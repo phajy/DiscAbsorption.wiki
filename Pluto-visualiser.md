@@ -5,3 +5,5 @@ The code is [`model_explorer.jl`](https://github.com/phajy/DiscAbsorption/blob/m
 Here's an example of the output. In this case you can slide the various parameter bars and the plot gets automatically generated. Note that some cells have "eye" icons to the left that can be toggled to show / hide the code.
 
 <img width="673" alt="image" src="https://github.com/user-attachments/assets/0da2de8d-5b14-4799-8fb5-8eb8cfe3316f" />
+
+You can edit the example code to change parameter ranges, include new parameters, etc.
